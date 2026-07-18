@@ -9,5 +9,3 @@ mlops_env/
 .idea/
 
 .DS_Store
-
-shap_model.pkl
