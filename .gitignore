@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+
+venv/
+mlops_env/
+
+.vscode/
+.idea/
+
+.DS_Store
+
+shap_model.pkl
